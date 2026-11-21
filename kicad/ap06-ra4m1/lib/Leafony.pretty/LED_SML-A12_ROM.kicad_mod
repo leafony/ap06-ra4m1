@@ -1,0 +1,224 @@
+(footprint "LED_SML-A12_ROM"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(tags "SML-A12U8TT86 ")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "f55765b8-1246-4934-8ded-406aff27ad20")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LED_SML-A12_ROM"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "b254b645-605b-4a38-83c2-4f9d26830aba")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "LED_SML-A12_ROM"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e1b9866d-2aa5-455e-8b6a-acec4ebe9eb7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fed8ab62-08dc-4c1c-bfb6-0d6d72d8ec83")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b86bad86-f900-4f84-9b51-1b4aa8fd1e02")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.2 -0.6)
+		(end -1.2 0.6)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "4e844e9a-65d8-499f-a63e-3442fee85102")
+	)
+	(fp_line
+		(start -1.2 0.6)
+		(end 0 0.6)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "ac3699a5-922d-4e08-9fe0-e99f691f1410")
+	)
+	(fp_line
+		(start 0 -0.6)
+		(end -1.2 -0.6)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "e79b104a-4741-4184-a83e-688879f567f6")
+	)
+	(fp_rect
+		(start -1.15 -0.91)
+		(end 1.15 0.50)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "34e84e47-afd4-455c-96f0-d23730a5c98d")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "608cf2fb-d421-4ad0-b0c4-bafcfa69f84f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -0.8 -0.34)
+		(end 0.8 -0.34)
+		(stroke (width 0.10) (type solid))
+		(layer "F.Fab")
+		(uuid "c07be6c5-d7e2-574d-8552-7bc2b7c62b39")
+	)
+	(fp_line
+		(start 0.8 -0.34)
+		(end 0.8 0.34)
+		(stroke (width 0.10) (type solid))
+		(layer "F.Fab")
+		(uuid "016809b9-365a-50a9-9348-30bb83ffff9f")
+	)
+	(fp_line
+		(start 0.8 0.34)
+		(end -0.8 0.34)
+		(stroke (width 0.10) (type solid))
+		(layer "F.Fab")
+		(uuid "7b7e967f-e4ce-5dfb-ae03-e627d0c63f5f")
+	)
+	(fp_line
+		(start -0.8 0.34)
+		(end -0.8 -0.34)
+		(stroke (width 0.10) (type solid))
+		(layer "F.Fab")
+		(uuid "52351237-bc8e-57d2-b0c4-24fc79dc019c")
+	)
+	(fp_line
+		(start -0.64 -0.34)
+		(end -0.6 -0.81)
+		(stroke (width 0.10) (type solid))
+		(layer "F.Fab")
+		(uuid "144f8bba-e3c8-5440-a2a2-4517f5052221")
+	)
+	(fp_line
+		(start -0.6 -0.81)
+		(end 0.6 -0.81)
+		(stroke (width 0.10) (type solid))
+		(layer "F.Fab")
+		(uuid "e3003f2e-9439-5c6b-a7f0-da4ca1cdff52")
+	)
+	(fp_line
+		(start 0.6 -0.81)
+		(end 0.64 -0.34)
+		(stroke (width 0.10) (type solid))
+		(layer "F.Fab")
+		(uuid "29dd82f9-d323-54e4-9133-d4605059dfeb")
+	)
+	(pad "1" smd rect
+		(at -0.75 0)
+		(size 0.6 0.8)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "b8b170dd-eaf8-42cb-9e29-cec9fc00d782")
+	)
+	(pad "2" smd rect
+		(at 0.75 0)
+		(size 0.6 0.8)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "f7a76708-19bd-4938-aec0-b2011d18fa62")
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "76d2d42a-7db4-47cd-87bf-1e187ebc94ed")
+		(hatch full 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+		)
+		(polygon
+			(pts
+				(xy -0.4992 -0.2286) (xy 0.4992 -0.2286) (xy 0.4992 0.2286) (xy -0.4992 0.2286)
+			)
+		)
+	)
+	(model "${KIPRJMOD}/lib/3dmodels/SML-A12U8TT86.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

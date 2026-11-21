@@ -1,0 +1,1198 @@
+(footprint "CN_F29_B29"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -0.115 2.24 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c03ff8bf-e413-4ab3-9b79-3ac462ba695c")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CN_F29_B29"
+		(at 0.901 3.51 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5d2288ae-4655-4930-976b-088ee33e5128")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "63785f17-a0b0-4b61-a8b4-8a446aa38fa1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b57ee38c-a981-4244-8e4f-f3013017d166")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "CN_F29_B29")
+	(attr smd exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy -2.175 -2.175) (xy -0.875 -2.175) (xy -0.875 0.225) (xy -2.175 0.225)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "5fc27c35-3e1c-4f96-817c-93b5570858a6")
+	)
+	(fp_poly
+		(pts
+			(xy -0.875 0.425) (xy 13.025 0.425) (xy 13.025 -2.475) (xy -0.875 -2.475)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "00000000-0000-0000-0000-00005c8122ea")
+	)
+	(fp_poly
+		(pts
+			(xy 13.025 -2.175) (xy 14.325 -2.175) (xy 14.325 0.225) (xy 13.025 0.225)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "00000000-0000-0000-0000-00005c81205d")
+	)
+	(fp_poly
+		(pts
+			(xy -2.175 -2.175) (xy -0.875 -2.175) (xy -0.875 0.225) (xy -2.175 0.225)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill yes)
+		(layer "B.Mask")
+		(uuid "00000000-0000-0000-0000-00005c81232d")
+	)
+	(fp_poly
+		(pts
+			(xy -0.875 0.425) (xy 13.025 0.425) (xy 13.025 -2.475) (xy -0.875 -2.475)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill yes)
+		(layer "B.Mask")
+		(uuid "00000000-0000-0000-0000-00005dca0bf7")
+	)
+	(fp_poly
+		(pts
+			(xy 13.025 -2.175) (xy 14.325 -2.175) (xy 14.325 0.225) (xy 13.025 0.225)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill yes)
+		(layer "B.Mask")
+		(uuid "00000000-0000-0000-0000-00005c812436")
+	)
+	(pad "" np_thru_hole circle
+		(at -2.175 -0.975)
+		(size 2.05 2.05)
+		(drill 2.05)
+		(layers "*.Cu" "*.Mask")
+		(solder_mask_margin 0.27)
+		(uuid "969b80c9-d428-4408-849f-60cb35be7265")
+	)
+	(pad "" np_thru_hole circle
+		(at 14.325 -0.975)
+		(size 2.05 2.05)
+		(drill 2.05)
+		(layers "*.Cu" "*.Mask")
+		(solder_mask_margin 0.27)
+		(uuid "0f5f828a-3c54-4646-b88b-df91e4ff8fa7")
+	)
+	(pad "B1" smd rect
+		(at 0 0)
+		(size 0.9 1.45)
+		(layers "B.Cu" "B.Mask")
+		(uuid "2526d88c-044c-4dcf-adfe-2471f5c2738a")
+	)
+	(pad "B2" smd custom
+		(at -0.225 -1.8)
+		(size 0.45 1.15)
+		(layers "B.Cu" "B.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "98caed21-8e15-4ac8-98be-3d9671f52e6f")
+	)
+	(pad "B3" smd custom
+		(at 1.125 -0.15 180)
+		(size 0.45 1.15)
+		(layers "B.Cu" "B.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "3b731f89-3d1d-46b0-bf2b-509636c64d49")
+	)
+	(pad "B4" smd custom
+		(at 0.675 -1.8)
+		(size 0.45 1.15)
+		(layers "B.Cu" "B.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "1c4aed8c-c05a-44fc-b6e9-f16215d3021f")
+	)
+	(pad "B5" smd custom
+		(at 2.025 -0.15 180)
+		(size 0.45 1.15)
+		(layers "B.Cu" "B.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "a0eb7d11-934c-4b80-956f-c47987be8c49")
+	)
+	(pad "B6" smd custom
+		(at 1.575 -1.8)
+		(size 0.45 1.15)
+		(layers "B.Cu" "B.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "56f9557e-7a93-41be-b7b2-8b4cd7b91f1a")
+	)
+	(pad "B7" smd custom
+		(at 2.925 -0.15 180)
+		(size 0.45 1.15)
+		(layers "B.Cu" "B.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "dd13a54d-9f45-4643-a539-346142d85a82")
+	)
+	(pad "B8" smd custom
+		(at 2.475 -1.8)
+		(size 0.45 1.15)
+		(layers "B.Cu" "B.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "bd752453-1067-4fc1-9679-c398abb1dd56")
+	)
+	(pad "B9" smd custom
+		(at 3.825 -0.15 180)
+		(size 0.45 1.15)
+		(layers "B.Cu" "B.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "8bd3bda5-8a90-4be2-a119-04d42424426c")
+	)
+	(pad "B10" smd custom
+		(at 3.375 -1.8)
+		(size 0.45 1.15)
+		(layers "B.Cu" "B.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "8c73efba-929f-4ff2-945d-9359d9b846ec")
+	)
+	(pad "B11" smd custom
+		(at 4.725 -0.15 180)
+		(size 0.45 1.15)
+		(layers "B.Cu" "B.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "872d7c66-e62d-4f1c-85af-17c5ab3a299a")
+	)
+	(pad "B12" smd custom
+		(at 4.275 -1.8)
+		(size 0.45 1.15)
+		(layers "B.Cu" "B.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "34053410-e19f-42ef-aad4-cb6612108dcc")
+	)
+	(pad "B13" smd custom
+		(at 5.625 -0.15 180)
+		(size 0.45 1.15)
+		(layers "B.Cu" "B.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "c26e3164-cf66-4f30-91c2-8ae2a84d6aa2")
+	)
+	(pad "B14" smd custom
+		(at 5.175 -1.8)
+		(size 0.45 1.15)
+		(layers "B.Cu" "B.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "4ed2032c-d2a5-4fc3-8576-3e0d9c0ef73f")
+	)
+	(pad "B15" smd custom
+		(at 6.525 -0.15 180)
+		(size 0.45 1.15)
+		(layers "B.Cu" "B.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "6d0477f8-015a-42bc-a7ef-e95b99b91884")
+	)
+	(pad "B16" smd custom
+		(at 6.075 -1.8)
+		(size 0.45 1.15)
+		(layers "B.Cu" "B.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "ad21515c-a9a8-441b-ae12-84e1f74603b9")
+	)
+	(pad "B17" smd custom
+		(at 7.425 -0.15 180)
+		(size 0.45 1.15)
+		(layers "B.Cu" "B.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "7e820cab-b1c6-4881-84ff-da5dda1f05a0")
+	)
+	(pad "B18" smd custom
+		(at 6.975 -1.8)
+		(size 0.45 1.15)
+		(layers "B.Cu" "B.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "469aa378-ec8b-4bdc-a768-41fe1dba40bb")
+	)
+	(pad "B19" smd custom
+		(at 8.325 -0.15 180)
+		(size 0.45 1.15)
+		(layers "B.Cu" "B.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "e25864a7-fc42-4886-a6d8-5b09d8400592")
+	)
+	(pad "B20" smd custom
+		(at 7.875 -1.8)
+		(size 0.45 1.15)
+		(layers "B.Cu" "B.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "73ce7ae3-861a-403e-81a9-d6a142eede3e")
+	)
+	(pad "B21" smd custom
+		(at 9.225 -0.15 180)
+		(size 0.45 1.15)
+		(layers "B.Cu" "B.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "d9196da8-bee8-4a91-94b2-db40ca6fb58d")
+	)
+	(pad "B22" smd custom
+		(at 8.775 -1.8)
+		(size 0.45 1.15)
+		(layers "B.Cu" "B.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "9af708a0-a7d9-4476-8ecd-1100745b9310")
+	)
+	(pad "B23" smd custom
+		(at 10.125 -0.15 180)
+		(size 0.45 1.15)
+		(layers "B.Cu" "B.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "2804c579-c4e4-438b-a1a5-5de6b0d5caac")
+	)
+	(pad "B24" smd custom
+		(at 9.675 -1.8)
+		(size 0.45 1.15)
+		(layers "B.Cu" "B.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "8e5d3066-01af-4a7f-9499-683dc8d344ef")
+	)
+	(pad "B25" smd custom
+		(at 11.025 -0.15 180)
+		(size 0.45 1.15)
+		(layers "B.Cu" "B.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "b72dba13-0e27-4fec-864a-2140de5c4485")
+	)
+	(pad "B26" smd custom
+		(at 10.575 -1.8)
+		(size 0.45 1.15)
+		(layers "B.Cu" "B.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "4f96a426-4c99-49a2-99fd-03060a4e4610")
+	)
+	(pad "B27" smd rect
+		(at 12.15 0)
+		(size 0.9 1.45)
+		(layers "B.Cu" "B.Mask")
+		(uuid "3327c7a0-4419-4499-9786-f2cb2eaf4fd8")
+	)
+	(pad "B28" smd custom
+		(at 11.475 -1.8)
+		(size 0.45 1.15)
+		(layers "B.Cu" "B.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "45060a48-8168-4d77-85b9-fe7808c7f250")
+	)
+	(pad "B29" smd custom
+		(at 12.375 -1.8)
+		(size 0.45 1.15)
+		(layers "B.Cu" "B.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "b7565f5e-7da2-4dd2-b8f5-dc181d5b8d5a")
+	)
+	(pad "F1" smd rect
+		(at 0 0)
+		(size 0.9 1.45)
+		(layers "F.Cu" "F.Mask")
+		(uuid "da369993-dd46-496b-8184-3cea7215fb1f")
+	)
+	(pad "F2" smd custom
+		(at -0.225 -1.8)
+		(size 0.45 1.15)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "7be1cacc-a997-4ffc-a40f-350e07a60a75")
+	)
+	(pad "F3" smd custom
+		(at 1.125 -0.15 180)
+		(size 0.45 1.15)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "3c6c2a59-19de-41a3-a4d2-6a6efd6e93de")
+	)
+	(pad "F4" smd custom
+		(at 0.675 -1.8)
+		(size 0.45 1.15)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "5f2b46d2-cb16-443a-900b-2cf263a5484a")
+	)
+	(pad "F5" smd custom
+		(at 2.025 -0.15 180)
+		(size 0.45 1.15)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "2de81ad0-f175-44d5-951c-d8c649148029")
+	)
+	(pad "F6" smd custom
+		(at 1.575 -1.8)
+		(size 0.45 1.15)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "78e088ad-56ba-48cd-9f2b-496854946032")
+	)
+	(pad "F7" smd custom
+		(at 2.925 -0.15 180)
+		(size 0.45 1.15)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "1d14e0cd-53a9-4b8b-878e-1695436045ac")
+	)
+	(pad "F8" smd custom
+		(at 2.475 -1.8)
+		(size 0.45 1.15)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "ebe4d92c-92e1-4613-8314-b7bcd80c9522")
+	)
+	(pad "F9" smd custom
+		(at 3.825 -0.15 180)
+		(size 0.45 1.15)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "5af427c2-fec8-42c9-a8a6-12bfbab28cb7")
+	)
+	(pad "F10" smd custom
+		(at 3.375 -1.8)
+		(size 0.45 1.15)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "f35784aa-bba5-4615-a7c6-b290ce4f16c3")
+	)
+	(pad "F11" smd custom
+		(at 4.725 -0.15 180)
+		(size 0.45 1.15)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "3ad6b1df-dc02-45d3-9008-5d2d5b790ff9")
+	)
+	(pad "F12" smd custom
+		(at 4.275 -1.8)
+		(size 0.45 1.15)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "57f8a93a-91e2-40a9-9c4b-282a80d9984b")
+	)
+	(pad "F13" smd custom
+		(at 5.625 -0.15 180)
+		(size 0.45 1.15)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "1615115d-f818-44c8-976c-a9ae98ec8d44")
+	)
+	(pad "F14" smd custom
+		(at 5.175 -1.8)
+		(size 0.45 1.15)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "8e75f457-0dfa-49ce-8672-04dd062881a9")
+	)
+	(pad "F15" smd custom
+		(at 6.525 -0.15 180)
+		(size 0.45 1.15)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "77f0a918-c039-416f-a865-929cd91c7640")
+	)
+	(pad "F16" smd custom
+		(at 6.075 -1.8)
+		(size 0.45 1.15)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "25f71416-4f2d-4b37-b4c6-61280d6f0f94")
+	)
+	(pad "F17" smd custom
+		(at 7.425 -0.15 180)
+		(size 0.45 1.15)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "ed54fb0a-6df3-4957-8b46-f3aa53234cd9")
+	)
+	(pad "F18" smd custom
+		(at 6.975 -1.8)
+		(size 0.45 1.15)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "9f4dc216-ff17-4369-8aff-7041155a6515")
+	)
+	(pad "F19" smd custom
+		(at 8.325 -0.15 180)
+		(size 0.45 1.15)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "b6d21c4a-82c6-43e9-9f1a-686761c29dde")
+	)
+	(pad "F20" smd custom
+		(at 7.875 -1.8)
+		(size 0.45 1.15)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "8dc7ff15-0517-48b3-9953-3c167019de24")
+	)
+	(pad "F21" smd custom
+		(at 9.225 -0.15 180)
+		(size 0.45 1.15)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "77c87799-87a7-44d0-bb78-add6b9de9bf0")
+	)
+	(pad "F22" smd custom
+		(at 8.775 -1.8)
+		(size 0.45 1.15)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "88079ce2-4efc-42e3-90fe-d1754ba21a88")
+	)
+	(pad "F23" smd custom
+		(at 10.125 -0.15 180)
+		(size 0.45 1.15)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "0ef11ef9-313f-4710-8b43-bdd38e3542c6")
+	)
+	(pad "F24" smd custom
+		(at 9.675 -1.8)
+		(size 0.45 1.15)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "9f6eb4ae-a5c9-41a0-a94e-53e475d99fb4")
+	)
+	(pad "F25" smd custom
+		(at 11.025 -0.15 180)
+		(size 0.45 1.15)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "3940c6ec-9035-4dbd-aa63-b5f41ec8846a")
+	)
+	(pad "F26" smd custom
+		(at 10.575 -1.8)
+		(size 0.45 1.15)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "c2863221-82fa-4cf0-8a7c-d2c7f014fcd9")
+	)
+	(pad "F27" smd rect
+		(at 12.15 0)
+		(size 0.9 1.45)
+		(layers "F.Cu" "F.Mask")
+		(uuid "766bb36d-cfba-492b-aeca-78469f6ad496")
+	)
+	(pad "F28" smd custom
+		(at 11.475 -1.8)
+		(size 0.45 1.15)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "d242b6a2-2661-4964-ad05-2dda21e3c86b")
+	)
+	(pad "F29" smd custom
+		(at 12.375 -1.8)
+		(size 0.45 1.15)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_circle
+				(center 0 -0.575)
+				(end 0.3 -0.575)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "17edea9d-a143-4028-9aa4-3e4d3c48405b")
+	)
+	(embedded_fonts no)
+)
