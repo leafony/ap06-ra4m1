@@ -28,7 +28,7 @@ SW1をPG側にするとMD端子がLowになり、赤色LED（D1）が点灯す�
 2. SW1をPG側にして、SW2（RST）を押して離します。AP06はSCI9経由のシリアル書き込みモードに入る設計です。
 3. PC側の書き込みツールでAZ01Cのシリアルポートを選びます。書き込み後はSW1を通常側に戻し、もう一度SW2を押して離すとプログラムが起動します。
 
-AZ01CはUSB–UART変換を行い、AP06はF18（RXD9）で受信、F20（TXD9）で送信します。上記は回路上の操作手順で、実機での書き込みと消費電力は未検証です。AP06専用のArduino variantは開発対象です。[PG・リセット回路](./kicad/ap06-ra4m1/reset_prog.kicad_sch) · [AZ01Cの仕様](https://docs.leafony.com/leaf/others/az01c/)
+AZ01CはUSB–UART変換を行い、AP06はF18（RXD9）で受信、F20（TXD9）で送信します。上記は回路上の操作手順で、実機での書き込みと消費電力は未検証です。PlatformIOのArduinoサンプルでは、このポートを `Serial` として使用します。[Hello Worldと書き込み手順](./platformio/hello_world/) · [PG・リセット回路](./kicad/ap06-ra4m1/reset_prog.kicad_sch) · [AZ01Cの仕様](https://docs.leafony.com/leaf/others/az01c/)
 
 ### バスの通信端子
 

@@ -1,0 +1,21 @@
+{
+  "name": "Leafony AP06 RA4M1",
+  "vendor": "Leafony",
+  "url": "https://docs.leafony.com/",
+  "frameworks": ["arduino"],
+  "build": {
+    "core": "arduino",
+    "cpu": "cortex-m4",
+    "mcu": "ra4m1",
+    "f_cpu": "48000000L",
+    "variant": "AP06",
+    "arduino": {"ldscript": "fsp.ld"},
+    "extra_flags": "-DARDUINO_LEAFONY_AP06 -DARDUINO_ARCH_RENESAS_UNO -DNO_USB -DCFG_TUSB_MCU=OPT_MCU_RAXXX"
+  },
+  "upload": {
+    "protocol": "custom",
+    "protocols": ["custom"],
+    "maximum_size": 262144,
+    "maximum_ram_size": 32768
+  }
+}
