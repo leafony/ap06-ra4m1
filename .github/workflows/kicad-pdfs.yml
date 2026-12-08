@@ -43,7 +43,7 @@ jobs:
           BOARD: kicad/ap06-ra4m1/ap06-ra4m1.kicad_pcb
         run: |
           for side in top bottom; do
-            kicad-cli pcb render --side "$side" --width 960 --height 960 --use-board-stackup-colors \
+            kicad-cli pcb render --side "$side" --width 960 --height 960 --zoom 0.9 --use-board-stackup-colors \
               --output "output/$side.png" "$BOARD"
           done
           kicad-cli pcb export glb --force --subst-models --no-dnp \

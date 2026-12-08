@@ -4574,6 +4574,17 @@
 			(uuid "17edea9d-a143-4028-9aa4-3e4d3c48405b")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")

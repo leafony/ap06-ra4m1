@@ -1712,6 +1712,17 @@
 			(uuid "7744617c-121c-4fc0-8a29-994c649f2386")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
@@ -3924,6 +3935,17 @@
 			(uuid "95860d26-4140-4244-a667-c18fa3db8f6a")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
@@ -5483,6 +5505,17 @@
 			(uuid "015ef38e-088f-4b2f-83b4-2c866930cf58")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
@@ -15183,6 +15216,17 @@
 			(uuid "4bf6de24-5c2f-42e8-9ccf-d4953b0ffff5")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
@@ -22493,6 +22537,17 @@
 			(uuid "20fa5a21-9a27-4bf3-98b3-f1e9f1e6b4e7")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
@@ -27162,6 +27217,17 @@
 			(uuid "da4010be-c778-4e5c-9973-808e6102c3b4")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
@@ -30570,6 +30636,17 @@
 			(uuid "17d8b3d5-a769-42fd-b042-b8f54e7efc50")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
@@ -32459,6 +32536,17 @@
 			(uuid "4224b0b8-86fa-4111-ae65-b1f022b982ca")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
@@ -54338,6 +54426,17 @@
 			(uuid "20e06969-23fd-446b-be67-ed6a24b385d3")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
@@ -61950,6 +62049,17 @@
 			(uuid "01321cfb-081d-48fc-a7f2-386f0392c826")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
@@ -69078,6 +69188,17 @@
 			(uuid "4039f391-b3c9-4c8f-9c4f-39a77c82488b")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Leafony:CN_F29_B29"
 		(layer "F.Cu")
@@ -70451,6 +70572,17 @@
 			(uuid "87ec740f-d175-435b-b442-d90d5f068a75")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Leafony:Renesas_PWQN0040_6x6mm_P0.5mm_EP4.5x4.5mm"
 		(layer "F.Cu")
