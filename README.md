@@ -44,6 +44,3 @@ AZ01CはUSB–UART変換を行い、AP06はF18（RXD9）で受信、F20（TXD9�
 
 同じ接点に割り当てられた機能はファームウェアで切り替えます。F3/B3（VBUS）とF4/B4（AREF）は表裏を導通させ、MCUには接続していません。CAN0の標準搭載は未決です。外付けトランシーバと外部主クロックの構成を検討する際には、主水晶とF17/F19の簡易SPIが端子を共用する点に注意してください。[Leafonyバス回路図](./kicad/ap06-ra4m1/leafony_bus.kicad_sch)
 
-## ライブラリとロゴの出典
-
-同梱のKiCadライブラリと3Dモデルのライセンス文書は `lib/` 以下にあります。「Leafony」はトリリオンノード研究会の登録商標です。[KiCadライブラリのライセンス](./kicad/ap06-ra4m1/lib/KiCad-LICENSE.md) · [3Dモデルのライセンス文書](./kicad/ap06-ra4m1/lib/3dmodels/) · [Leafonyのライセンス・商標表記](https://docs.leafony.com/license/)
