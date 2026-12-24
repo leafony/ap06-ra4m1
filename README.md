@@ -1,6 +1,6 @@
 # Leafony AP06 RA4M1
 
-AP06は、Renesas RA4M1を搭載する3.3 VのLeafonyプロセッサリーフです。このリポジトリには試作版 **Prototype A** のハードウェア設計を収録しています。
+AP06は、Renesas RA4M1を搭載する3.3 VのLeafonyプロセッサリーフです。
 
 | 部品面 | 裏面 |
 | :---: | :---: |
