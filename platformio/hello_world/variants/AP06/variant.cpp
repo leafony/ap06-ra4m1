@@ -43,9 +43,5 @@ int32_t getPinIndex(bsp_io_port_pin_t pin) {
 extern "C" const ioport_cfg_t g_bsp_pin_cfg = {};
 
 void initVariant() {
-    // AP06 has no 32.768 kHz crystal. The Arduino timebase uses AGT on PCLKB.
-    R_BSP_RegisterProtectDisable(BSP_REG_PROTECT_CGC);
-    R_SYSTEM->SOSCCR_b.SOSTP = 1;
-    R_BSP_RegisterProtectEnable(BSP_REG_PROTECT_CGC);
     R_IOPORT_Open(&g_ioport_ctrl, &g_bsp_pin_cfg);
 }
