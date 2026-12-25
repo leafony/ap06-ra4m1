@@ -6848,6 +6848,16 @@
 		(uuid "eceef49c-2412-5688-9c47-56d406e24e1b")
 	)
 	(gr_line
+		(start 46.24 30.45)
+		(end 46.24 44.15)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "97c2016d-74fb-5523-8faf-0511ed92b664")
+	)
+	(gr_line
 		(start 25 27.5)
 		(end 45 27.5)
 		(stroke
@@ -7108,7 +7118,7 @@
 		(uuid "8174b4de-74b1-48db-ab8e-c8432251095b")
 	)
 	(gr_text "PG"
-		(at 45.85 31 90)
+		(at 45.35 31 90)
 		(layer "F.SilkS")
 		(uuid "8a5be0fc-2da4-4930-8ed4-d1f94f910ef8")
 		(effects
